@@ -1,4 +1,4 @@
-· Autor: [Alejandro José Martel Torres](https://github.com/AlejandroMartel1)     - Acceso directo al proyecto: [CodeSandbox](ENLACE_CODESANDBOX)  - Demo del proyecto:  [youtube](https://www.youtube.com/watch?v=ip7XIEp4XbM).
+· Autor: [Alejandro José Martel Torres](https://github.com/AlejandroMartel1)     - Acceso directo al proyecto: [CodeSandbox](https://codesandbox.io/p/sandbox/practica-9-xz6hgh)  - Demo del proyecto:  [youtube](https://www.youtube.com/watch?v=ip7XIEp4XbM).
 
 # Laberinto con física
 
